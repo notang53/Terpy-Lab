@@ -11,11 +11,11 @@ export default function NanoSyrub() {
 
     return (
         <section
-            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:pt-28 overflow-hidden"
+            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_120%] lg:pt-20 overflow-hidden -mb-2 sm:-mb-3 lg:-mb-6"
             style={{ backgroundImage: `url(${bgPatternImg})` }}
         >
             {/* Main Container */}
-            <div className="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 lg:gap-12 gap-0 items-center relative z-20">
+            <div className="max-w-8xl lg:mb-20 mb-10 w-full grid grid-cols-1 lg:grid-cols-12 lg:gap-20 gap-0 items-center relative z-20">
 
                 {/* LEFT COLUMN: Product Image */}
                 <motion.div 
@@ -23,7 +23,7 @@ export default function NanoSyrub() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-                    className="lg:col-span-6 relative flex items-center justify-center lg:mt-0 mt-10 min-h-[450px]"
+                    className="lg:col-span-6 relative flex items-center justify-center lg:mt-0 mt-10 min-h-[550px]"
                 >
                     <div className="relative flex items-center justify-center w-full">
 
@@ -36,7 +36,7 @@ export default function NanoSyrub() {
                             whileHover={{ scale: 1.04, y: -8, rotate: 1 }}
                             src={FourSectionLeft}
                             alt="Nano Syrup THC Bottle"
-                            className="relative z-35 w-[300px] sm:w-[250px] lg:w-[400px] object-contain drop-shadow-2xl cursor-pointer"
+                            className="relative z-35 left-0 lg:-left-12 w-[300px] sm:w-[250px] lg:w-[400px] object-contain drop-shadow-2xl cursor-pointer"
                         />
 
                     </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { IoLocationOutline } from "react-icons/io5";
 
-import bgPatternImg from '../assets/images/plan.png'; 
+import bgImg from '../assets/images/set.png';
 import icon1 from '../assets/images/1-icon.png';
 import icon2 from '../assets/images/2-icon.png';
 import icon3 from '../assets/images/3-icon.png';
@@ -11,14 +11,15 @@ import icon4 from '../assets/images/4-icon.png';
 const OfficialRetail = () => {
     return (
         <section
-            className="relative w-full min-h-screen flex flex-col justify-between px-6 sm:px-12 lg:px-20 py-12 bg-no-repeat bg-cover bg-center font-sans overflow-hidden"
-            style={{ backgroundImage: `url(${bgPatternImg})` }}
+            className="relative z-10 w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-20 lg:py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:mb-20 mb-0 overflow-hidden -mt-20 sm:-mt-20 lg:pt-0 pt-20 lg:-mt-28"
+            style={{ backgroundImage: `url(${bgImg})` }}
         >
+
             {/* Top Content & Map Area Container */}
             <div className="flex flex-col lg:flex-row justify-between items-start gap-12 w-full max-w-7xl mx-auto z-20">
 
                 {/* Left Side: Title & Description */}
-                <motion.div 
+                <motion.div
                     initial={{ opacity: 0, x: -40 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
@@ -26,7 +27,7 @@ const OfficialRetail = () => {
                     className="max-w-md mt-6 lg:ml-8"
                 >
                     {/* Badge */}
-                    <motion.div 
+                    <motion.div
                         initial={{ opacity: 0, y: -15 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -50,7 +51,7 @@ const OfficialRetail = () => {
                     </motion.h1>
 
                     {/* Subtext */}
-                    <motion.p 
+                    <motion.p
                         initial={{ opacity: 0, y: 15 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -61,7 +62,7 @@ const OfficialRetail = () => {
                     </motion.p>
 
                     {/* Action Button */}
-                    <motion.button 
+                    <motion.button
                         whileHover={{ scale: 1.03, backgroundColor: "#4a5238" }}
                         whileTap={{ scale: 0.97 }}
                         transition={{ duration: 0.2 }}
@@ -72,7 +73,7 @@ const OfficialRetail = () => {
                 </motion.div>
 
                 {/* Right Side: Germany Partners Card */}
-                <motion.div 
+                <motion.div
                     initial={{ opacity: 0, x: 40 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
@@ -93,7 +94,7 @@ const OfficialRetail = () => {
                     {/* Distributors List */}
                     <div className="flex flex-col gap-3 mb-4">
                         {/* Item 1 */}
-                        <motion.div 
+                        <motion.div
                             whileHover={{ scale: 1.02, x: 4 }}
                             className="flex items-center justify-between p-3 bg-gray-50/80 rounded-2xl border border-gray-100 hover:bg-white transition-all cursor-pointer"
                         >
@@ -114,7 +115,7 @@ const OfficialRetail = () => {
                         </motion.div>
 
                         {/* Item 2 */}
-                        <motion.div 
+                        <motion.div
                             whileHover={{ scale: 1.02, x: 4 }}
                             className="flex items-center justify-between p-3 bg-gray-50/80 rounded-2xl border border-gray-100 hover:bg-white transition-all cursor-pointer"
                         >
@@ -135,7 +136,7 @@ const OfficialRetail = () => {
                         </motion.div>
 
                         {/* Item 3 */}
-                        <motion.div 
+                        <motion.div
                             whileHover={{ scale: 1.02, x: 4 }}
                             className="flex items-center justify-between p-3 bg-gray-50/80 rounded-2xl border border-gray-100 hover:bg-white transition-all cursor-pointer"
                         >
@@ -156,7 +157,7 @@ const OfficialRetail = () => {
                         </motion.div>
 
                         {/* Item 4 */}
-                        <motion.div 
+                        <motion.div
                             whileHover={{ scale: 1.02, x: 4 }}
                             className="flex items-center justify-between p-3 bg-gray-50/80 rounded-2xl border border-gray-100 hover:bg-white transition-all cursor-pointer"
                         >
@@ -178,7 +179,7 @@ const OfficialRetail = () => {
                     </div>
 
                     {/* Bottom Card Button */}
-                    <motion.button 
+                    <motion.button
                         whileHover={{ scale: 1.02, backgroundColor: "#4a327a" }}
                         whileTap={{ scale: 0.98 }}
                         className="w-full bg-[#5B3E96] text-white font-semibold py-3.5 rounded-2xl text-xs sm:text-sm transition-all shadow-md cursor-pointer flex items-center justify-center gap-2"
@@ -190,49 +191,51 @@ const OfficialRetail = () => {
             </div>
 
             {/* Bottom Stats Cards */}
-            <motion.div 
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.9, delay: 0.3 }}
-                className="w-full max-w-[700px] mx-auto lg:ml-0 lg:absolute lg:left-20 lg:mt-0 mt-10 lg:bottom-10 grid grid-cols-1 sm:grid-cols-3 gap-4 z-20"
-            >
-                {/* Stat 1 */}
-                <motion.div 
-                    whileHover={{ scale: 1.03, y: -3 }}
-                    className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
+            <div className='hidden lg:block'>
+                <motion.div
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.9, delay: 0.3 }}
+                    className="w-full max-w-[680px] mx-auto lg:ml-0 lg:absolute lg:left-20 lg:mt-0 mt-10 lg:bottom-10 grid grid-cols-1 sm:grid-cols-3 gap-4 z-20"
                 >
-                    <img src={icon4} alt="" />
-                    <div>
-                        <h4 className="text-xl font-extrabold text-[#1E2029]">28+</h4>
-                        <p className="text-xs font-semibold text-gray-500">Official European Partners</p>
-                    </div>
-                </motion.div>
+                    {/* Stat 1 */}
+                    <motion.div
+                        whileHover={{ scale: 1.03, y: -3 }}
+                        className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
+                    >
+                        <img src={icon4} alt="" />
+                        <div>
+                            <h4 className="text-xl font-extrabold text-[#1E2029]">28+</h4>
+                            <p className="text-xs font-semibold text-gray-500">Official European Partners</p>
+                        </div>
+                    </motion.div>
 
-                {/* Stat 2 */}
-                <motion.div 
-                    whileHover={{ scale: 1.03, y: -3 }}
-                    className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
-                >
-                    <img src={icon4} alt="" />
-                    <div>
-                        <h4 className="text-xl font-extrabold text-[#1E2029]">12</h4>
-                        <p className="text-xs font-semibold text-gray-500">Distribution Regions</p>
-                    </div>
-                </motion.div>
+                    {/* Stat 2 */}
+                    <motion.div
+                        whileHover={{ scale: 1.03, y: -3 }}
+                        className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
+                    >
+                        <img src={icon4} alt="" />
+                        <div>
+                            <h4 className="text-xl font-extrabold text-[#1E2029]">12</h4>
+                            <p className="text-xs font-semibold text-gray-500">Distribution Regions</p>
+                        </div>
+                    </motion.div>
 
-                {/* Stat 3 */}
-                <motion.div 
-                    whileHover={{ scale: 1.03, y: -3 }}
-                    className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
-                >
-                    <img src={icon4} alt="" />
-                    <div>
-                        <h4 className="text-xl font-extrabold text-[#1E2029]">100%</h4>
-                        <p className="text-xs font-semibold text-gray-500">Third-Party Verified</p>
-                    </div>
+                    {/* Stat 3 */}
+                    <motion.div
+                        whileHover={{ scale: 1.03, y: -3 }}
+                        className="bg-white/90 backdrop-blur-md rounded-2xl p-3 flex items-center gap-4 shadow-md border border-white/80"
+                    >
+                        <img src={icon4} alt="" />
+                        <div>
+                            <h4 className="text-xl font-extrabold text-[#1E2029]">100%</h4>
+                            <p className="text-xs font-semibold text-gray-500">Third-Party Verified</p>
+                        </div>
+                    </motion.div>
                 </motion.div>
-            </motion.div>
+            </div>
 
         </section>
     );
