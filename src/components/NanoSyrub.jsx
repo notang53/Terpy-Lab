@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 // Import or link your assets here
 import bottleImg from '../assets/images/2-section.png';
-import appleSliceImg from '../assets/images/frame 1.png';
+import appleSliceImg from '../assets/images/Frame 1.png';
 import floatingAppleImg from '../assets/images/blur-2.png';
 import WaterMarkImg from '../assets/images/watermark.png';
 import wholeAppleImg from '../assets/images/3-sec-bottle.png'; // Agar whole apple ki image alag ho toh yahan import karein

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { FaInstagram, FaTwitter, FaFacebookF, FaArrowRight } from 'react-icons/fa';
 import { HiOutlineMail } from 'react-icons/hi';
 import TerpyLab from '../../assets/images/terpylabs-logo.png';
-import Codesinc from '../../assets/images/Codesinc.png';
+import Codesinc from '../../assets/images/codesinc.png';
 
 const Footer = () => {
     return (
