@@ -11,7 +11,7 @@ import icon4 from '../assets/images/4-icon.png';
 const OfficialRetail = () => {
     return (
         <section
-            className="relative z-10 w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-20 lg:py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:mb-20 mb-0 overflow-hidden -mt-20 lg:pt-20 pt-10 lg:-mt-28"
+            className="relative z-10 w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-20 lg:py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:mb-20 mb-0 overflow-hidden -mt-28 lg:pt-20 pt-10 lg:-mt-28"
             style={{ backgroundImage: `url(${bgImg})` }}
         >
 
@@ -24,7 +24,7 @@ const OfficialRetail = () => {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-                    className="max-w-md mt-6 lg:ml-8"
+                    className="max-w-md mt-6 lg:ml-8 mt-20"
                 >
                     {/* Badge */}
                     <motion.div

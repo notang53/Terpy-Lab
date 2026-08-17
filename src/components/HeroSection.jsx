@@ -97,7 +97,7 @@ const Hero = () => {
         >
           <motion.div 
             whileHover={{ scale: 1.02, x: 3 }}
-            className="flex items-center space-x-2 bg-white/80 border border-[#BFACFE] px-4 py-2 rounded-full shadow-xs cursor-default"
+            className="flex items-center w-[200px] space-x-2 bg-white/80 border border-[#BFACFE] px-4 py-2 rounded-full shadow-xs cursor-default"
           >
             <FaCircleCheck className="text-[#BFACFE] bg-black rounded-full text-xs " />
             <span className="text-xs text-black">Third-Party Lab Tested</span>
@@ -105,7 +105,7 @@ const Hero = () => {
 
           <motion.div 
             whileHover={{ scale: 1.02, x: 3 }}
-            className="flex items-center space-x-2 bg-white/80 border border-[#BFACFE] px-4 py-2 rounded-full shadow-xs cursor-default"
+            className="flex items-center w-[200px]  space-x-2 bg-white/80 border border-[#BFACFE] px-4 py-2 rounded-full shadow-xs cursor-default"
           >
             <FaCircleCheck className="text-[#BFACFE] bg-black rounded-full text-xs" />
             <span className="text-xs text-black">EU Compliance Focused</span>

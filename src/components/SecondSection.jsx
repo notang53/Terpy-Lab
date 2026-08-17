@@ -153,7 +153,7 @@ export default function SecondSection() {
                         <motion.div
                             whileHover={{ backgroundColor: "#F1F5F9", scale: 1.01 }}
                             transition={{ duration: 0.2 }}
-                            className="w-full bg-[#FAFAFA] border border-gray-200/80 rounded-xl py-3 px-4 flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-gray-600 mb-3 cursor-pointer"
+                            className="w-full bg-[#FAFAFA] border border-gray-200/80 rounded-xl py-3 px-2 flex items-center justify-center gap-6 text-xs sm:text-sm font-medium text-gray-600 mb-3 cursor-pointer"
                         >
                             <svg className="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
