@@ -11,7 +11,7 @@ import icon4 from '../assets/images/4-icon.png';
 const OfficialRetail = () => {
     return (
         <section
-            className="relative z-10 w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-20 lg:py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:mb-20 mb-0 overflow-hidden -mt-20 sm:-mt-20 lg:pt-0 pt-20 lg:-mt-28"
+            className="relative z-10 w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-20 lg:py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:mb-20 mb-0 overflow-hidden -mt-20 lg:pt-20 pt-10 lg:-mt-28"
             style={{ backgroundImage: `url(${bgImg})` }}
         >
 

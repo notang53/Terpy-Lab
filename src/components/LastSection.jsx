@@ -10,7 +10,7 @@ const LastSection = () => {
             className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:pt-28 overflow-hidden"
             style={{ backgroundImage: `url(${bgImage})` }}
         >
-            <div className="max-w-7xl lg:mt-0 mt-20 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div className="max-w-8xl lg:mt-0 mt-20 w-full grid grid-cols-1 lg:grid-cols-12 gap-20 items-center relative z-10">
 
                 {/* Left Side: Content & Success Box */}
                 <motion.div 

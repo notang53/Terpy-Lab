@@ -12,7 +12,7 @@ import blurImg from '../assets/images/blur.png';
 const Hero = () => {
   return (
     <section
-      className="relative w-full overflow-hidden flex flex-col lg:flex-row items-center justify-center px-4 sm:px-6 lg:px-16 py-12 pt-20 bg-no-repeat bg-center bg-[length:100%_100%]"
+      className="relative w-full flex flex-col lg:flex-row items-center justify-center px-4 sm:px-6 lg:px-16 py-12 lg:py-28 bg-no-repeat bg-center bg-[length:100%_100%]"
       style={{ backgroundImage: `url(${sectionBg})` }}
     >
 
@@ -37,7 +37,7 @@ const Hero = () => {
           <img
             src={brandLogo}
             alt="Terpy Labs Brand"
-            className="h-10 md:h-16 mt-10 object-contain cursor-pointer"
+            className="h-12 md:h-16 lg:mt-10 mt-16 object-contain cursor-pointer"
           />
         </motion.div>
 
@@ -166,7 +166,7 @@ const Hero = () => {
             duration: 5, 
             ease: "easeInOut" 
           }}
-          className="absolute -bottom-10 left-[12%] md:left-[18%] lg:left-[380px] w-16 h-16 md:w-20 md:h-20 opacity-80 blur-[3px] z-50 pointer-events-none"
+          className="absolute -bottom-20 left-[12%] md:left-[18%] lg:left-[380px] w-16 h-16 md:w-20 md:h-20 opacity-80 blur-[3px] z-50 pointer-events-none"
         >
           <img src={blurImg} alt="Floating Blueberry" className="w-full h-full object-contain" />
         </motion.div>

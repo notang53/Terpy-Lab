@@ -15,11 +15,11 @@ import Blueberry from '../assets/images/blueberry.png'
 export default function NanoSyrub() {
     return (
         <section
-            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:pt-28 overflow-hidden"
+            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_100%] lg:pt-28 overflow-hidden lg:pb-20 pb-0"
             style={{ backgroundImage: `url(${bgPatternImg})` }}
         >
             {/* Main Container */}
-            <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-20">
+            <div className="max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-20">
 
                 {/* LEFT COLUMN: Title, Description, Flavors & Specs */}
                 <motion.div
@@ -58,28 +58,33 @@ export default function NanoSyrub() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                        className="flex flex-wrap items-center gap-3 bg-white/60 backdrop-blur-md p-2 rounded-full border border-white/80 shadow-sm mb-6"
+                        className="flex lg:-translate-x-8 flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 bg-white/60 backdrop-blur-md p-1.5 sm:p-2 rounded-2xl sm:rounded-full border border-white/80 shadow-sm mb-6 mx-auto"
                     >
+                        {/* Blueberry Button (Active State Example) */}
                         <motion.button
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
-                            className="flex items-center gap-2 px-4 py-2 hover:rounded-full text-xs sm:text-sm font-bold hover:bg-white text-[#1E2029] hover:shadow-sm border border-gray-100 transition-all cursor-pointer"
+                            className="flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold bg-white text-[#1E2029] shadow-sm border border-gray-100 transition-all cursor-pointer flex-1 sm:flex-initial"
                         >
-                            <img src={Blueberry} alt="" className='w-5' /> Blueberry
+                            <img src={Blueberry} alt="" className='w-4 sm:w-5' /> Blueberry
                         </motion.button>
+
+                        {/* Green Apple Button */}
                         <motion.button
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
-                            className="flex items-center gap-2 px-4 py-2 hover:rounded-full text-xs sm:text-sm font-bold hover:bg-white text-[#1E2029] hover:shadow-sm border border-gray-100 transition-all cursor-pointer"
+                            className="flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold hover:bg-white text-[#1E2029] hover:shadow-sm border border-transparent hover:border-gray-100 transition-all cursor-pointer flex-1 sm:flex-initial"
                         >
-                            <img src={GreenApple} alt="" className='w-5' /> Green Apple <span className="text-green-600">✓</span>
+                            <img src={GreenApple} alt="" className='w-4 sm:w-5' /> Green Apple <span className="text-green-600">✓</span>
                         </motion.button>
+
+                        {/* Cherry Button */}
                         <motion.button
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
-                            className="flex items-center gap-2 px-4 py-2 hover:rounded-full text-xs sm:text-sm font-bold hover:bg-white text-[#1E2029] hover:shadow-sm border border-gray-100 transition-all cursor-pointer"
+                            className="flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold hover:bg-white text-[#1E2029] hover:shadow-sm border border-transparent hover:border-gray-100 transition-all cursor-pointer flex-1 sm:flex-initial"
                         >
-                            <img src={Cherry} alt="" className='w-5' /> 
+                            <img src={Cherry} alt="" className='w-4 sm:w-5' />
                             Cherry
                         </motion.button>
                     </motion.div>

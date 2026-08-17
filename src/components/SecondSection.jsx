@@ -10,7 +10,7 @@ import Counter from './counter.jsx';
 
 export default function SecondSection() {
     return (
-        <section className="relative w-full min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 lg:py-16 py-8 overflow-hidden">
+        <section className="relative w-full min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 lg:py-20 py-8 overflow-hidden">
 
             {/* Background Floating Apples (Decorations with floating animation) */}
             <motion.img
@@ -37,7 +37,7 @@ export default function SecondSection() {
             <motion.img
                 src={floatingAppleImg}
                 alt="apple"
-                className="absolute -bottom-4 left-[320px] w-20 h-20 md:block lg:block hidden pointer-events-none"
+                className="absolute bottom-2 left-[320px] w-20 h-20 md:block lg:block hidden pointer-events-none"
                 animate={{ y: [0, 12, 0], rotate: [0, -8, 0] }}
                 transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
             />
@@ -88,7 +88,7 @@ export default function SecondSection() {
 
                     {/* Rotating Circle Badge */}
                     <div
-                        className="absolute -bottom-8 md:block lg:block hidden left-[265px] cursor-pointer"
+                        className="absolute -bottom-4 md:block lg:block hidden left-[265px] cursor-pointer"
                     >
                         <img src={circle} alt="" className="w-32 h-32" />
                     </div>
@@ -99,7 +99,7 @@ export default function SecondSection() {
                     <motion.img
                         src={floatingAppleImg}
                         alt="apple"
-                        className="absolute top-0 right-60 w-20 h-20 md:block lg:block hidden pointer-events-none"
+                        className="absolute top-0 right-48 w-20 h-20 md:block lg:block hidden pointer-events-none"
                         animate={{ rotate: [0, 10, -10, 0], y: [0, -8, 0] }}
                         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
                     />

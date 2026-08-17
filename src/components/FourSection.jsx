@@ -11,7 +11,7 @@ export default function NanoSyrub() {
 
     return (
         <section
-            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_120%] lg:pt-20 overflow-hidden -mb-2 sm:-mb-3 lg:-mb-6"
+            className="relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-12 bg-no-repeat bg-center bg-[length:100%_120%] lg:pt-28 overflow-hidden -mt-12 lg:-mb-3"
             style={{ backgroundImage: `url(${bgPatternImg})` }}
         >
             {/* Main Container */}
