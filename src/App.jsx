@@ -1,29 +1,27 @@
-import React, { useState, useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import React, { useState } from 'react';
+import { Routes, Route } from "react-router-dom";
 
 import Header from '../src/components/layout/Header';
 import Footer from '../src/components/layout/Footer';
 import Home from '../src/pages/Home';
-import About from '../src/pages/About';
-import Services from './pages/Services';
-import Contact from './pages/Contact';
-
+import Loader from './components/Loader';
 
 const App = () => {
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
     <>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        {/* <Route path="/About" element={<About />} />
-        <Route path="/Services" element={<Services />} />
-        <Route path="/Contact" element={<Contact />} /> */}
-      </Routes>
-      <Footer />
+      {isLoading && <Loader onLoadingComplete={() => setIsLoading(false)} />}
+      
+      <div className={isLoading ? "hidden" : "block"}>
+        <Header />
+        <Routes>
+          <Route path="/" element={<Home />} />
+        </Routes>
+        <Footer />
+      </div>
     </>
   );
 }
 
-export default App
-
-
+export default App;
